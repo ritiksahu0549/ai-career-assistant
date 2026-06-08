@@ -1,5 +1,5 @@
 import React from 'react';
-import { Code2, Database, LayoutTemplate, TerminalSquare, ExternalLink } from 'lucide-react';
+import { Database, LayoutTemplate, TerminalSquare, ExternalLink } from 'lucide-react';
 import './Skills.css';
 
 const skillsData = [
