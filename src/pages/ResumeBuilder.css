@@ -1,0 +1,110 @@
+.resume-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.resume-form {
+  position: sticky;
+  top: 6rem;
+}
+
+.mt-4 { margin-top: 1.5rem; }
+
+/* A4 Paper Preview */
+.resume-preview-wrapper {
+  display: flex;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--glass-border);
+  overflow-x: auto;
+}
+
+.resume-paper {
+  background: white;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 20mm;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  color: #333; /* Dark text for the printable resume */
+  font-family: 'Helvetica', 'Arial', sans-serif;
+}
+
+.resume-header {
+  text-align: center;
+  border-bottom: 2px solid #333;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.r-name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.r-contact {
+  font-size: 13px;
+  color: #555;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.r-section {
+  margin-bottom: 20px;
+}
+
+.r-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+  text-transform: uppercase;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.r-text {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.r-item {
+  margin-bottom: 12px;
+}
+
+.r-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.r-item-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #222;
+}
+
+.r-item-date {
+  font-size: 13px;
+  color: #666;
+  font-style: italic;
+}
+
+@media (max-width: 1024px) {
+  .resume-layout {
+    grid-template-columns: 1fr;
+  }
+  .resume-form {
+    position: static;
+  }
+}
